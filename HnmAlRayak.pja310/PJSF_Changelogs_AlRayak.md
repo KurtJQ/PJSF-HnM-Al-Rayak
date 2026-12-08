@@ -1,5 +1,9 @@
 Hearts and Minds Al Rayak
 
+v1.0.1
+- Added villages that were ontop of each other to blacklist in core\def\mission.sqf (line 144)
+- Changed default param for Arsenal restriction in core\def\param.hpp (line 444)
+
 v1.0.0
 - Removed default loadout from define_mod.sqf (line 56-74)
 - Switched default radio loadout from ACRE to TFAR in define_mod.sqf (line 54)
